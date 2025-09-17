@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    // Build
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Environment setup & latest features
+    "lib": ["ESNext"],
+    "target": "ES2022", // Changed from ESNext for better Node.js compatibility
+    "module": "commonjs", // Changed from "Preserve"
+    "moduleDetection": "force",
+    "jsx": "react-jsx",
+    "allowJs": true,
+
+    // Module resolution for Node.js
+    "moduleResolution": "node", // Changed from "bundler" for Node.js
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+
+    // Remove these for build output
+    // "allowImportingTsExtensions": true, // Removed - prevents compilation
+    // "verbatimModuleSyntax": true, // Removed - can cause issues
+    "noEmit": false, // Changed from true - this was preventing output!
+
+    // Add these for better Node.js support
+    "declaration": true,
+    "declarationMap": false,
+    "sourceMap": false,
+
+    // Best practices
+    "strict": true,
+    "skipLibCheck": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "forceConsistentCasingInFileNames": true,
+
+    // Some stricter flags (disabled by default)
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noPropertyAccessFromIndexSignature": false
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.spec.ts"]
+}

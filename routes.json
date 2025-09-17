@@ -1,0 +1,10 @@
+{
+  "count": 1,
+  "routes": [
+  {
+    "group": "/auth",
+    "path": "/auth/login",
+    "method": "post"
+  }
+]
+}
