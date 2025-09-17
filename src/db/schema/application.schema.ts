@@ -52,16 +52,16 @@ export const application = sqliteTable(
       mode: "boolean"
     }).default(false),
 
-    firstName: text("first_name").notNull(),
+    firstName: text("first_name"),
     middleName: text("middle_name"),
     otherNames: text("other_names"),
-    lastName: text("last_name").notNull(),
+    lastName: text("last_name"),
 
     phoneNumber: text("phone_number"),
 
-    birthDay: integer("birth_day").notNull(),
-    birthMonth: text("birth_month").notNull(),
-    birthYear: integer("birth_year").notNull(),
+    birthDay: integer("birth_day"),
+    birthMonth: text("birth_month"),
+    birthYear: integer("birth_year"),
     gender: text({ enum: ["male", "female"] }),
 
     // Identification

@@ -2,7 +2,6 @@ import z from "zod";
 import { defineApi } from "../../lib/api/api";
 import { defineRequestHandler, defineValidator } from "../../lib/api/handlers";
 import { createApplicantSchema } from "../../schemas/applicant.zod";
-import areApplicationsOpen from "../services/are-applications-open";
 import { HttpException } from "../../lib/api/http";
 import { db } from "../../db/connection";
 import { UserRole, user } from "../../db/schema/user.schema";
@@ -23,10 +22,6 @@ export default defineApi(
     const { email, password, name } = req.validatedBody as z.infer<
       typeof createApplicantSchema
     >;
-
-    if (!(await areApplicationsOpen())) {
-      throw HttpException.forbidden("Applications are not open at this time.");
-    }
 
     const allUsers = await db
       .select({ id: user.id, email: user.email })

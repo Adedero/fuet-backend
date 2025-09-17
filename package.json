@@ -5,7 +5,7 @@
   "scripts": {
     "rm:dist": "node ./bin/clear-dist",
     "create:docs": "node ./bin/create-doc.js",
-    "dev": "bun src/server.ts --watch",
+    "dev": "bun run --hot src/server.ts",
     "build": "tsc",
     "start": "node ./bin/clear-dist && tsc && node ./dist/server.js",
     "server": "node ./dist/server.js",
