@@ -1,10 +1,25 @@
 {
-  "count": 1,
+  "count": 4,
   "routes": [
+  {
+    "group": "/applicants",
+    "path": "/applicants",
+    "method": "post"
+  },
   {
     "group": "/auth",
     "path": "/auth/login",
     "method": "post"
+  },
+  {
+    "group": "/applicants/me",
+    "path": "/applicants/me/applications/initialize",
+    "method": "post"
+  },
+  {
+    "group": "/applicants/me",
+    "path": "/applicants/me/applications/{applicationId}",
+    "method": "put"
   }
 ]
 }

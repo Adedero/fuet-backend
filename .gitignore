@@ -37,3 +37,6 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 
 # Secrets
 private/
+
+# Generated
+src/lib/api/generated.ts
