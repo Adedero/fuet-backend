@@ -1,13 +1,13 @@
-import { defineApi } from "../../../lib/api/api";
-import { defineRequestHandler } from "../../../lib/api/handlers";
-import areApplicationsOpen from "../../services/are-applications-open";
-import { HttpException } from "../../../lib/api/http";
-import { AuthUser } from "../../../lib/auth";
-import getCurrentSchoolSession from "../../services/get-current-school-session";
-import { db } from "../../../db/connection";
-import { application } from "../../../db/schema/application.schema";
+import { defineApi } from "../../../../lib/api/api";
+import { defineRequestHandler } from "../../../../lib/api/handlers";
+import areApplicationsOpen from "../../../services/are-applications-open";
+import { HttpException } from "../../../../lib/api/http";
+import { AuthUser } from "../../../../lib/auth";
+import getCurrentSchoolSession from "../../../services/get-current-school-session";
+import { db } from "../../../../db/connection";
+import { application } from "../../../../db/schema/application.schema";
 import { and, eq } from "drizzle-orm";
-import generateApplicationNumber from "../../services/generate-application-number";
+import generateApplicationNumber from "../../../services/generate-application-number";
 
 export default defineApi(
   {

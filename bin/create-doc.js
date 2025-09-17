@@ -435,8 +435,8 @@ function generateHTML(grouped) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The official API documentation for Travel Echo">
-  <title>Travel Echo API Documentation</title>
+  <meta name="description" content="The official API documentation for FUET School Portal">
+  <title>FUET School Portal API Documentation</title>
   <link rel="icon" type="image/ico" href="/favicon.ico">
   <style>
     :root {
@@ -727,14 +727,14 @@ function generateHTML(grouped) {
 </head>
 <body>
   <header class="header">
-    <h1>Travel Echo</h1>
+    <h1>FUET School Portal</h1>
     <p class="version">v1.0.0</p>
     <br />
-    <p class="description">API documentation for the Travel Echo application</p>
+    <p class="description">API documentation for the FUET School Portal application</p>
     <hr style="margin: 0.875rem 0; border: 1px solid var(--slate-200)" />
     <div style="font-family: monospace; font-size: 1rem;">
       <p>Base url: </p>
-      <p><b>https://travel-echo-backend.onrender.com/api/v1</b></p>
+      <p><b>https://fuet-backend-bq4v.onrender.com/api/v1</b></p>
     </div>
   </header>
 

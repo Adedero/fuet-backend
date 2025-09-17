@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The official API documentation for Travel Echo">
-  <title>Travel Echo API Documentation</title>
+  <meta name="description" content="The official API documentation for FUET School Portal">
+  <title>FUET School Portal API Documentation</title>
   <link rel="icon" type="image/ico" href="/favicon.ico">
   <style>
     :root {
@@ -295,14 +295,14 @@
 </head>
 <body>
   <header class="header">
-    <h1>Travel Echo</h1>
+    <h1>FUET School Portal</h1>
     <p class="version">v1.0.0</p>
     <br />
-    <p class="description">API documentation for the Travel Echo application</p>
+    <p class="description">API documentation for the FUET School Portal application</p>
     <hr style="margin: 0.875rem 0; border: 1px solid var(--slate-200)" />
     <div style="font-family: monospace; font-size: 1rem;">
       <p>Base url: </p>
-      <p><b>https://travel-echo-backend.onrender.com/api/v1</b></p>
+      <p><b>https://fuet-backend-bq4v.onrender.com/api/v1</b></p>
     </div>
   </header>
 
@@ -411,10 +411,10 @@
               </div>
             </div>
           </div> <div class="api">
-            <header class="api-header post">
-              <p class="method">POST</p>
-              <p style="font-family: monospace; font-weight: 600; font-size: 0.9rem;">/applicants/me/applications/initialize</p>
-              <p style="font-size: 0.9rem; color: var(--slate-600)">Create a new application for the current school session</p>
+            <header class="api-header put">
+              <p class="method">PUT</p>
+              <p style="font-family: monospace; font-weight: 600; font-size: 0.9rem;">/applicants/me/applications/{application_id}</p>
+              <p style="font-size: 0.9rem; color: var(--slate-600)">Updates an application</p>
 
               <div class="icons">
               <div class="protected" style="color: var(--slate-400)">
@@ -448,6 +448,162 @@
                   <div>
                     <input type="radio" name="content-Applications-1" id="response-Applications-1" value="response" />
                     <label for="response-Applications-1" style="font-size: 0.785rem; font-weight: 600">Response</label>
+                  </div>
+                </header>
+    
+                <div class="content-section" style="margin-top: 0.75rem; font-size: 0.88rem; font-weight: 500;">
+                  <section data-content="params" class="params-content">
+                    <div style="overflow-x: auto; font-family: monospace; border-radius: 5px;">
+                      <table class="simple-table">
+                        <thead>
+                          <tr style="text-align: left;">
+                            <th>Name</th>
+                            <th>Type</th>
+                            <th>Required</th>
+                            <th>Description</th>
+                          </tr>
+                        </thead>
+
+                        <tbody>
+                          
+                          <tr>
+                            <td>
+                              <b>application_id</b>
+                            </td>
+                            <td style="color: var(--blue-600)">path</td>
+                            <td style="font-style: italic;">true</td>
+                            <td>The application ID</td>
+                          </tr>
+                          
+                        </tbody>
+                      </table>
+                    </div>
+                  </section>
+
+                  <section data-content="headers" class="headers-content">
+                    <div class="code-block">
+                    <code>
+                        <span>Content-Type:</span>
+                        <span style="font-weight: 600;">application/json</span>
+                      </code>
+                      <code>
+                        <span>Authorization:</span>
+                        <span style="font-weight: 600;">Bearer &lt;token&gt;</span>
+                      </code>
+                      
+                    </div>
+                  </section>
+
+                  <section data-content="body" class="body-content">
+                        <div class="body-desc">All fields in the body are optional</div>
+                        <div class="code-block">
+                          <div>
+                            <code style="color: var(--slate-300); font-size: 0.8rem; font-weight: 600">json</code>
+                            <hr style="margin: 0.5rem 0; border: 0.8px solid var(--white); opacity: 0.2" />
+                          </div>
+                          <code>
+                            <pre>{
+  "firstName": "string | null",
+  "lastName": "string | null",
+  "middleName": "string | null",
+  "otherNames": "string | null",
+  "phoneNumber": "string | null",
+  "birthDay": "number | null",
+  "birthMonth": "string | null",
+  "birthYear": "number | null",
+  "gender": "male | female | null",
+  "stateOfOrigin": "string | null",
+  "lga": "string | null",
+  "nationality": "string | null",
+  "nin": "string | null",
+  "address": "string | null",
+  "firstParentName": "string | null",
+  "firstParentAddress": "string | null",
+  "firstParentStatus": "living | deceased | null",
+  "secondParentName": "string | null",
+  "secondParentAddress": "string | null",
+  "secondParentStatus": "living | deceased | null",
+  "nextOfKinName": "string | null",
+  "nextOfKinAddress": "string | null",
+  "nextOfKinRelationship": "string | null",
+  "nextOfKinPhoneNumber": "string | null",
+  "course": "string | null",
+  "degreeType": "string | null",
+  "jambRegNumber": "string | null",
+  "secondarySchoolName": "string | null",
+  "secondarySchoolAddress": "string | null",
+  "secondarySchoolGraduationMonth": "string | null",
+  "secondarySchoolGraduationYear": "number | null",
+  "passportUrl": "string | null",
+  "birthCertificateUrl": "string | null",
+  "stateOfOriginUrl": "string | null",
+  "oLevelResultUrl": "string | null",
+  "postUTMESlipUrl": "string | null",
+  "admissionFormPaymentReceiptUrl": "string | null"
+}</pre>
+                          </code>
+                        </div>
+                      </section>
+
+                  <section data-content="response" class="response-content">
+                        
+                        <div class="code-block">
+                        <div>
+                          <code style="color: var(--slate-300); font-size: 0.8rem; font-weight: 600">json</code>
+                          <hr style="margin: 0.5rem 0; border: 0.8px solid var(--white); opacity: 0.2" />
+                        </div>
+                        <code>
+                          <pre>{
+  "success": true,
+  "message": "string",
+  "application": {
+    ...
+  }
+}</pre>
+                        </code>
+                      </div>
+                    </section>
+                </div>
+              </div>
+            </div>
+          </div> <div class="api">
+            <header class="api-header post">
+              <p class="method">POST</p>
+              <p style="font-family: monospace; font-weight: 600; font-size: 0.9rem;">/applicants/me/applications/initialize</p>
+              <p style="font-size: 0.9rem; color: var(--slate-600)">Create a new application for the current school session</p>
+
+              <div class="icons">
+              <div class="protected" style="color: var(--slate-400)">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="22px" height="22px" viewBox="0 -960 960 960" fill="currentColor"><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/></svg>
+                </div>
+
+                <div class="chevron" style="color: var(--slate-700)">
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/></svg>
+                </div>
+              </div>
+            </header>
+
+            <div class="content">
+              <div class="content-wrapper" style="padding-top: 1.2rem;">
+                <header class="content-header" style="display: flex; align-items: center; gap: 0.8rem;">
+                  <div>
+                    <input type="radio" name="content-Applications-2" id="params-Applications-2" value="params" checked="true" />
+                    <label for="params-Applications-2" style="font-size: 0.785rem; font-weight: 600">Params</label>
+                  </div>
+                  
+                  <div>
+                    <input type="radio" name="content-Applications-2" id="headers-Applications-2" value="headers" />
+                    <label for="headers-Applications-2" style="font-size: 0.785rem; font-weight: 600">Headers</label>
+                  </div>
+    
+                  <div>
+                    <input type="radio" name="content-Applications-2" id="body-Applications-2" value="body" />
+                    <label for="body-Applications-2" style="font-size: 0.785rem; font-weight: 600">Body</label>
+                  </div>
+    
+                  <div>
+                    <input type="radio" name="content-Applications-2" id="response-Applications-2" value="response" />
+                    <label for="response-Applications-2" style="font-size: 0.785rem; font-weight: 600">Response</label>
                   </div>
                 </header>
     
